@@ -1,0 +1,25 @@
+﻿# Python virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Node (if you use npm)
+node_modules/
+package-lock.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
